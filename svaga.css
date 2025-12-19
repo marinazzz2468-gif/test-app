@@ -1,0 +1,135 @@
+.banner-babyshka {
+  position: relative;
+  height: 320px;
+  width: 1000px;
+  background: #18a7e0;
+  border-radius: 24px;
+  /* overflow: hidden; */
+  color: #fff;
+  
+  font-family: "BBH Bogle", sans-serif;
+}
+
+/* О ЗАБОТЕ */
+.content h1 {
+  margin: 40px 0px 0px 60px;
+  font-size: 45px;
+}
+
+/* Пожилые люди нуждаются в вашей поддержке */
+.content p {
+  max-width: 230px;
+  margin: 40px 0px 0px 60px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* Помочь */
+.content button {
+  background: #fff;
+  color: #18a7e0;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 999px;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 15px;
+  margin: 40px 0px 0px 60px;
+}
+
+/* Социальная реклама */
+.badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: rgba(255,255,255,.2);
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid rgb(255, 255, 255);
+  font-size: 14px;
+}
+
+/* Самый большой цветок */
+.photo-shape {
+  position: absolute;
+  right: 110px;
+  top: 165px;
+  width: 190px;
+  height: 190px;
+  transform: rotate(55deg);
+}
+
+.photo-shape img {
+  width: 100%;
+  height: 100%;
+}
+
+/* Маленькие цветочки */
+.flo-wer {
+    position: relative;
+}
+
+.flo-wer1,
+.flo-wer2,
+.flo-wer3,
+.flo-wer4 {
+    position: absolute
+}
+
+.flo-wer .flo-wer1 {
+    width: 160px;
+    height: 160px;
+    left: 310px;
+    top: -280px;
+}
+
+.flo-wer .flo-wer2 {
+    width: 50px;
+    height: 50px;
+    top: -35px;
+    left: 220px;
+}
+
+.flo-wer .flo-wer3 {
+    width: 50px;
+    height: 50px;
+    top: -190px;
+    left: 920px;
+}
+
+.flo-wer .flo-wer4 {
+    width: 40px;
+    height: 40px;
+    top: -120px;
+    left: 40px;
+    margin-left: 60%;
+}
+
+
+.heart {
+  position: absolute;
+  color: #fff;
+}
+
+.heart-1 {
+  font-size: 42px;
+  bottom: 24px;
+  left: 360px;
+  transform: rotate(-36deg);
+}
+
+.heart-2 {
+  font-size: 26px;
+  top: 50px;
+  right: 70px;
+}
+
+.heart-3 {
+  font-size: 36px;
+  bottom: 30px;
+  right: 40px;
+}
+
+.heartClip {
+  background-image: url(img/photo_2025-12-18_23-23-07.png);
+}
