@@ -26,3 +26,8 @@ h1 {
     color: red;
     text-decoration: underline;
 }
+
+.feature-3 {
+    background-color: darkred;
+    font-size: 30px;
+}
