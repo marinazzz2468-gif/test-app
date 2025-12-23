@@ -130,6 +130,8 @@
   right: 40px;
 }
 
-.heartClip {
-  background-image: url(img/photo_2025-12-18_23-23-07.png);
+#heartClip {
+  position: absolute;
+  left: 100px;
+  top: 50px;
 }
