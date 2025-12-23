@@ -39,7 +39,7 @@
   <i class="fa-solid fa-heart heart heart-2"></i>
   <i class="fa-solid fa-heart heart heart-3"></i>
 
-  <svg width="500" height="500" viewBox="0 0 500 500" class="heartClip">
+  <!-- <svg width="350" height="350" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="heartClip">
     <path d="
       M12 21
       C9 18.5 3.5 14.5 3.5 9.2
@@ -50,7 +50,32 @@
       C20.5 14.5 15 18.5 12 21
       Z
     "/>
-  </svg>
+  </svg> -->
+
+  <svg width="350" height="350" viewBox="0 0 24 24"
+     xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <clipPath id="heartClip">
+      <path d="M12 21
+               C9 18.5 3.5 14.5 3.5 9.2
+               C3.5 6.4 5.7 4.5 8.3 4.5
+               C10.1 4.5 11.4 5.5 12 6.9
+               C12.6 5.5 13.9 4.5 15.7 4.5
+               C18.3 4.5 20.5 6.4 20.5 9.2
+               C20.5 14.5 15 18.5 12 21 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Фото -->
+  <image
+    href="img/IMG_0538 (1).jpg"
+    width="21"
+    height="21"
+    clip-path="url(#heartClip)"
+    preserveAspectRatio="xMidYMid slice"
+  />
+</svg>
 
 
 </section>
